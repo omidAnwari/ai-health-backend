@@ -1,0 +1,11 @@
+fever,cough,headache,fatigue,sore_throat,runny_nose,disease
+1,1,1,1,1,1,Pertussis
+1,1,0,1,1,1,Pertussis
+1,0,1,1,0,0,Malaria
+1,0,1,1,0,1,Malaria
+1,1,1,0,0,1,Measles
+1,1,0,0,0,1,Measles
+0,1,0,1,1,1,AllergicRhinitis
+0,0,1,0,1,1,AllergicRhinitis
+1,0,1,1,0,0,CCHF
+1,0,1,1,0,1,CCHF
