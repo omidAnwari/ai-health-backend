@@ -19,7 +19,10 @@ import arabic_reshaper
 from bidi.algorithm import get_display
 
 
-FONT_PATH = r"C:\Windows\Fonts\arial.ttf"
+FONT_PATH = r"C:\Windows\Fonts\tahoma.ttf"
+
+if not os.path.exists(FONT_PATH):
+    FONT_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 pdfmetrics.registerFont(
     TTFont("DariFont", FONT_PATH)
